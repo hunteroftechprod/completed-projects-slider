@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Completed Projects — Slider</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="projects" aria-labelledby="projects-title" aria-roledescription="carousel">
+      <div class="projects__layout">
+        <nav class="projects__links" aria-label="Select a project">
+          <a class="projects__link is-active" href="#admiral" data-index="0" aria-current="true">Rostov-on-Don, Admiral</a>
+          <a class="projects__link" href="#sochi" data-index="1">Sochi Thieves</a>
+          <a class="projects__link" href="#patriotic" data-index="2">Rostov-on-Don Patriotic</a>
+        </nav>
+
+        <div class="projects__content">
+          <h1 class="projects__title" id="projects-title">Completed<br>projects</h1>
+          <p class="projects__description">Only a small part of the work performed by our company is presented on the site. For 14 years on in the construction market we have made happy more than 1000 families</p>
+
+          <dl class="projects__details" aria-live="polite" aria-atomic="true">
+            <div class="projects__detail">
+              <dt>City:</dt>
+              <dd><span data-field="city">Rostov-on-Don</span><br><span data-field="complex">LCD admiral</span></dd>
+            </div>
+            <div class="projects__detail">
+              <dt>Apartment area:</dt>
+              <dd data-field="area">81 m2</dd>
+            </div>
+            <div class="projects__detail">
+              <dt>Repair time:</dt>
+              <dd data-field="time">3.5 months</dd>
+            </div>
+            <div class="projects__detail">
+              <dt>Repair cost:</dt>
+              <dd data-field="cost">Upon request</dd>
+            </div>
+          </dl>
+
+          <div class="projects__controls" aria-label="Slider controls">
+            <button type="button" class="projects__arrow" data-direction="-1" aria-label="Previous project">
+              <svg width="42" height="14" viewBox="0 0 42 14" fill="none" aria-hidden="true"><path d="M41 7H1M1 7L7 1M1 7L7 13" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="projects__dots" aria-label="Choose a slide">
+              <button type="button" class="projects__dot is-active" data-index="0" aria-label="Slide 1: Admiral" aria-current="true"></button>
+              <button type="button" class="projects__dot" data-index="1" aria-label="Slide 2: Sochi"></button>
+              <button type="button" class="projects__dot" data-index="2" aria-label="Slide 3: Patriotic"></button>
+            </div>
+            <button type="button" class="projects__arrow" data-direction="1" aria-label="Next project">
+              <svg width="42" height="14" viewBox="0 0 42 14" fill="none" aria-hidden="true"><path d="M1 7H41M41 7L35 1M41 7L35 13" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <figure class="projects__visual">
+          <img class="projects__image" src="images/admiral.jpg" alt="Admiral apartment with two armchairs by the window" width="679" height="482">
+        </figure>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
